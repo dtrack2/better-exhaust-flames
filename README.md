@@ -1,10 +1,10 @@
-# Better Car Flames
+# Better Exhaust Flames
 
 **Real exhaust flames for GTA VI, timed to every pop.** Replaces the weak vanilla backfire puffs. No game files changed.
 
 ![Before and after](media/before-after.gif)
 
-### [⬇ Download the latest version](https://github.com/dtrack2/better-car-flames/releases/latest) · [Installation guide](#installation-guide)
+### [⬇ Download the latest version](https://github.com/dtrack2/better-exhaust-flames/releases/latest) · [Installation guide](#installation-guide)
 
 ## What it does
 
@@ -47,10 +47,10 @@ VISE is the mod loader. This mod can't run without it. **Already have VISE 0.7.1
 
 **Check that it worked:** your VODKA folder now has a file called `vise.log` and a folder called `plugins`.
 
-### Step 4: Install Better Car Flames
+### Step 4: Install Better Exhaust Flames
 
-1. Open the [Better Car Flames download page](https://github.com/dtrack2/better-car-flames/releases/latest).
-2. Under **Assets**, download `BetterCarFlames-1.0.zip`. Don't pick "Source code".
+1. Open the [Better Exhaust Flames download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest).
+2. Under **Assets**, download `BetterExhaustFlames-1.0.zip`. Don't pick "Source code".
 3. Right-click the zip and choose **Extract All**.
 4. Copy the `plugins` folder from it into your VODKA folder. If Windows asks about merging or replacing, say yes.
 
@@ -62,8 +62,8 @@ your VODKA folder
 ├─ xinput1_4.dll           (from VISE)
 ├─ vise_core.dll           (from VISE)
 └─ plugins
-   ├─ BetterCarFlames.asi
-   └─ BetterCarFlames.ini
+   ├─ BetterExhaustFlames.asi
+   └─ BetterExhaustFlames.ini
 ```
 
 Use the `plugins` folder, **not** the `mods` folder.
@@ -72,7 +72,7 @@ Use the `plugins` folder, **not** the `mods` folder.
 
 1. Start the game and load story mode. The mod is on by default.
 2. Get in a **sports, super or muscle car**. Ordinary cars stay clean on purpose.
-3. Press **Shift + K**. You should see "Better Car Flames: OFF" at the top of the screen. Press it again to turn it back on.
+3. Press **Shift + K**. You should see "Better Exhaust Flames: OFF" at the top of the screen. Press it again to turn it back on.
 4. Rev the engine high and let off the gas, or drive hard and shift at high revs.
 
 ## It's not working
@@ -80,17 +80,17 @@ Use the `plugins` folder, **not** the `mods` folder.
 | Problem | What to do |
 |---|---|
 | There's no `vise.log` in the VODKA folder | VISE isn't installed in the right place. Do step 3 again. |
-| Shift + K shows nothing | Check that both BetterCarFlames files are in `plugins`, not in `mods` or in a second `plugins` folder inside it. Then restart the game. |
+| Shift + K shows nothing | Check that both BetterExhaustFlames files are in `plugins`, not in `mods` or in a second `plugins` folder inside it. Then restart the game. |
 | Shift + K works, but there are no flames | Use a sports car and rev it high. Calm driving gives no fire. |
-| Still stuck | Open `vise.log` in Notepad and search for "Better Car Flames". Then open an [issue](https://github.com/dtrack2/better-car-flames/issues) and say what you found. |
+| Still stuck | Open `vise.log` in Notepad and search for "Better Exhaust Flames". Then open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) and say what you found. |
 
 ## Remove
 
-Close the game and delete `BetterCarFlames.asi` and `BetterCarFlames.ini` from `plugins`.
+Close the game and delete `BetterExhaustFlames.asi` and `BetterExhaustFlames.ini` from `plugins`.
 
 ## Settings
 
-Open `plugins\BetterCarFlames.ini` in Notepad, then restart the game.
+Open `plugins\BetterExhaustFlames.ini` in Notepad, then restart the game.
 
 | Setting | What it does |
 |---|---|
@@ -109,7 +109,7 @@ The mod was tested in game with VISE 0.7.1. Newer versions support the same plug
 
 ## Found a bug?
 
-Open an [issue](https://github.com/dtrack2/better-car-flames/issues) with a short clip with sound, the car, and the flame colour. If you add `vise.log`, look through it first: it can show folder names from your PC.
+Open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) with a short clip with sound, the car, and the flame colour. If you add `vise.log`, look through it first: it can show folder names from your PC.
 
 ## Credits
 

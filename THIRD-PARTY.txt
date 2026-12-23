@@ -1,4 +1,4 @@
-Better Car Flames is built on the public plugin interface of VISE (https://github.com/letilav0/VISE).
+Better Exhaust Flames is built on the public plugin interface of VISE (https://github.com/letilav0/VISE).
 
 MIT License
 
