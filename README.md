@@ -4,7 +4,7 @@
 
 ![Before and after](media/before-after.gif)
 
-### [⬇ Download the latest version](https://github.com/dtrack2/better-car-flames/releases/latest)
+### [⬇ Download the latest version](https://github.com/dtrack2/better-car-flames/releases/latest) · [Installation guide](#installation-guide)
 
 ## What it does
 
@@ -16,20 +16,77 @@
 - **Night ready:** flames and glow are toned down at night, and no light leaks inside the car in first person.
 - **Shift + K:** turn the whole mod on or off any time while playing.
 
-## You need
+## Installation guide
 
-- GTA VI build **1.0.2.1**, story mode, running through **VODKA** on Windows (the only launcher tested so far)
-- [VISE](https://github.com/letilav0/VISE/releases/latest) **0.7.1** or newer
+Never installed a mod before? Follow these steps in order.
 
-## Install
+You need **GTA VI build 1.0.2.1** in **story mode**, running on Windows through **VODKA**. That's the only launcher tested so far.
 
-1. Close the game.
-2. Download `BetterCarFlames-1.0.zip` and copy its `plugins` folder into the folder that has `vodka.exe`.
-3. Start the game. The mod is on by default.
+### Step 1: Make sure the game runs
 
-**Used the AfterFire Jet test version?** Delete `AfterFireJet.asi` and `AfterFireJet.ini` from `plugins` first, or both will run.
+Start the game through VODKA once without any mods. If you don't have VODKA yet, get it only from [vodka.build](https://vodka.build/) and set it up first.
 
-**Remove:** close the game and delete `BetterCarFlames.asi` and `BetterCarFlames.ini` from `plugins`.
+Then **close the game**.
+
+### Step 2: Find your VODKA folder
+
+This is the folder that has `vodka.exe` in it. You'll need it in the next steps.
+
+Can't find it? In the VODKA launcher, open **Mods → Folders** and select **Open folder**. That opens a folder called `mods`. Go **up one level** and you're there.
+
+### Step 3: Install VISE
+
+VISE is the mod loader. This mod can't run without it. **Already have VISE 0.7.1 or newer? Skip to step 4.**
+
+1. Open the [VISE download page](https://github.com/letilav0/VISE/releases/latest).
+2. Under **Assets**, download `VISE-Runner-Bundle-...-windows-x64.zip`. Don't pick the Linux, Kelvaroq or Developer SDK files.
+3. Right-click the zip and choose **Extract All**. Don't run anything from inside the zip.
+4. In the extracted folder, double-click `Install-VISE.cmd`. It should find VODKA by itself. If it asks for a folder, choose the one with `vodka.exe`.
+5. If it asks about a trainer or menu, pick what you like. This mod doesn't need one, so **None** is fine.
+6. Start the game once, wait until you're in story mode, then close it.
+
+**Check that it worked:** your VODKA folder now has a file called `vise.log` and a folder called `plugins`.
+
+### Step 4: Install Better Car Flames
+
+1. Open the [Better Car Flames download page](https://github.com/dtrack2/better-car-flames/releases/latest).
+2. Under **Assets**, download `BetterCarFlames-1.0.zip`. Don't pick "Source code".
+3. Right-click the zip and choose **Extract All**.
+4. Copy the `plugins` folder from it into your VODKA folder. If Windows asks about merging or replacing, say yes.
+
+It should look like this:
+
+```text
+your VODKA folder
+├─ vodka.exe
+├─ xinput1_4.dll           (from VISE)
+├─ vise_core.dll           (from VISE)
+└─ plugins
+   ├─ BetterCarFlames.asi
+   └─ BetterCarFlames.ini
+```
+
+Use the `plugins` folder, **not** the `mods` folder.
+
+### Step 5: Try it
+
+1. Start the game and load story mode. The mod is on by default.
+2. Get in a **sports, super or muscle car**. Ordinary cars stay clean on purpose.
+3. Press **Shift + K**. You should see "Better Car Flames: OFF" at the top of the screen. Press it again to turn it back on.
+4. Rev the engine high and let off the gas, or drive hard and shift at high revs.
+
+## It's not working
+
+| Problem | What to do |
+|---|---|
+| There's no `vise.log` in the VODKA folder | VISE isn't installed in the right place. Do step 3 again. |
+| Shift + K shows nothing | Check that both BetterCarFlames files are in `plugins`, not in `mods` or in a second `plugins` folder inside it. Then restart the game. |
+| Shift + K works, but there are no flames | Use a sports car and rev it high. Calm driving gives no fire. |
+| Still stuck | Open `vise.log` in Notepad and search for "Better Car Flames". Then open an [issue](https://github.com/dtrack2/better-car-flames/issues) and say what you found. |
+
+## Remove
+
+Close the game and delete `BetterCarFlames.asi` and `BetterCarFlames.ini` from `plugins`.
 
 ## Settings
 
@@ -44,9 +101,11 @@ Open `plugins\BetterCarFlames.ini` in Notepad, then restart the game.
 | `every_car` | 1 = flames on ordinary cars too |
 | `toggle_key` | 0 = turns the Shift + K key off |
 
-## Known issue
+## Good to know
 
 You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
+
+The mod was tested in game with VISE 0.7.1. Newer versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 
