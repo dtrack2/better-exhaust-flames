@@ -25,7 +25,7 @@ You need **game version 1.0.2.1** in **story mode**, on Windows, running through
 | PC build | Status | Where VISE and `plugins` go |
 |---|---|---|
 | **VODKA** | Tested in game | next to `vodka.exe` |
-| **Larp More Better** | Should work | `bin` |
+| **Larp More Better** | Tested in game | `bin` |
 | **LarpCity** | Should work | `Larp\bin` |
 | **CNF-Larp** | Should work | `bin` |
 | **Clancy** | Should work | `mods\vise` |
@@ -106,7 +106,7 @@ Open `plugins\BetterExhaustFlames.ini` in Notepad, then restart the game.
 
 You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
-The mod was tested in game on VODKA with VISE 0.7.1. Newer versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+The mod was tested in game on VODKA (with VISE 0.7.1) and on Larp More Better. Newer versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 

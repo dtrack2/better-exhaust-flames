@@ -10,7 +10,7 @@
 
 Flames, sounds and settings are the same as in 1.0.
 
-The mod has only been tried in game on VODKA so far, and that was before this update. The other builds run the same game version and support VISE, so it should work there too. If you try one, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues).
+Tested in game on VODKA (before this update) and Larp More Better. The other builds run the same game version and support VISE, so it should work there too. If you try one, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues).
 
 ## 1.0
 
