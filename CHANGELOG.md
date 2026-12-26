@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.8 (26 December 2026)
+
+- **New flame look: Realistic.** Hot core, blue root, torn edges and a few embers, different every pop. Turn it on in the menu: **Flames**, **Look**.
+- **New flame look: Afterburner.** A hot jet with shimmering air, fire and smoke. Settings: Smoke, Heat core.
+- **Light type setting**, for every look (**Lighting** page):
+  - **Performance** (the default): the same light as in 1.0 and 1.1, easiest on your PC.
+  - **Volumetric**: the fire lights up the air and smoke around it, with more light on the car and lights that move with each flame. **Air glow** sets how strong.
+- **Fire light setting** for the realistic look: the game's own fire glows inside the flame.
+- **Wind setting**: Off (the default), Light or Strong. On some revs the flame sways and ripples as if a gust catches it.
+- **Quality setting** for the realistic look: Low, Medium, High or Ultra (full screen resolution, the default).
+- **New in-game menu:** press **Shift + L** to change flame length, size, colour, burn time, glow, pops and more while you play. Everything is saved.
+- **Pick any flame colour**, whatever kit your car has. Includes rainbow and a custom colour.
+- **Presets:** **Classic** sets everything the way it was in 1.0 and 1.1. **Realistic** gives you the new flame with volumetric light. Your own settings are kept, so you can switch back.
+- **Styles:** Subtle, Normal or Wild in one step.
+- **Changed: only cars with a flame kit from the mod shop shoot flames now.** Want it like before? Set **Cars** to **Sporty cars** in the menu. There's also **Every car**.
+
+**Known issue:** with the Realistic look, the flame can show a split second before its light hits the car.
+
+Tested in game on VODKA. Larp More Better was tested with 1.1. The other builds run the same game version and support VISE, so it should work there too. If you try one, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues).
+
 ## 1.1 (25 December 2026)
 
 **Now made for more PC builds, not just VODKA:** Larp More Better, LarpCity, CNF-Larp, Clancy, VIctory, ReVIctory, Vesper and LARPSLOP. One download for all of them.

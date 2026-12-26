@@ -6,14 +6,21 @@
 
 ### [⬇ Download the latest version](https://github.com/dtrack2/better-exhaust-flames/releases/latest) · [Installation guide](#installation-guide) · [What's new](CHANGELOG.md)
 
+![The Realistic look in six colours](media/colours.jpg)
+
+*The Realistic look with volumetric light, filmed in game. Watch the showcase video on the [release page](https://github.com/dtrack2/better-exhaust-flames/releases/latest).*
+
 ## What it does
 
 - **Real flames:** long exhaust flames shoot out of the pipes instead of the tiny vanilla puff.
 - **Fires with the pops:** flames only come with an actual backfire you can hear. Calm driving stays clean.
 - **Every burst is different:** sometimes one short pop, sometimes a long crackle.
 - **All flame colours:** uses the exhaust flame colour you picked in the mod shop.
-- **Only on cars that fit:** sports, super, muscle, classic sports, coupes and bikes, plus any car with a flame kit from the shop.
+- **Only on modded cars:** a car needs an exhaust flame kit from the mod shop. Want it on all sporty cars, or every car? Change it in the menu.
 - **Night ready:** flames and glow are toned down at night, and no light leaks inside the car in first person.
+- **In-game menu (Shift + L):** change flame length, size, colour, glow, pops and more while you play.
+- **Three looks:** Classic, **Realistic** (hot core, blue root, torn edges) or **Afterburner** (hot jet with shimmering air). Pick one in the menu.
+- **Two light types:** **Performance** for the best frame rate, or **Volumetric**, where the fire lights up the air and smoke around it.
 - **Shift + K:** turn the whole mod on or off any time while playing.
 
 ## Installation guide
@@ -25,7 +32,7 @@ You need **game version 1.0.2.1** in **story mode**, on Windows, running through
 | PC build | Status | Where VISE and `plugins` go |
 |---|---|---|
 | **VODKA** | Tested in game | next to `vodka.exe` |
-| **Larp More Better** | Tested in game | `bin` |
+| **Larp More Better** | Tested in game with 1.1 | `bin` |
 | **LarpCity** | Should work | `Larp\bin` |
 | **CNF-Larp** | Should work | `bin` |
 | **Clancy** | Should work | `mods\vise` |
@@ -59,7 +66,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.1.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -70,8 +77,8 @@ Updating? Do the same. Your settings are kept.
 ### Step 4: Try it
 
 1. Start the game and load story mode. The mod is on by default.
-2. Get in a **sports, super or muscle car**. Ordinary cars stay clean on purpose.
-3. Press **Shift + K**. You should see "Better Exhaust Flames: OFF" at the top of the screen. Press it again to turn it back on.
+2. Get in a car and press **Shift + L**. The menu should open. Press **Enter** to try a flame.
+3. By default only cars with a **flame kit from the mod shop** shoot flames. To change that, set **Cars** in the menu.
 4. Rev the engine high and let off the gas, or drive hard and shift at high revs.
 
 ## It's not working
@@ -80,8 +87,8 @@ Updating? Do the same. Your settings are kept.
 |---|---|
 | There's no `vise.log` | VISE isn't installed in the right place. Do step 2 again. |
 | The installer says VISE was not found | Choose your build's main folder, not the game's folder. If that doesn't help, do step 2 again. |
-| Shift + K shows nothing | Check that both BetterExhaustFlames files are in the `plugins` folder right next to `vise_core.dll`. Then restart the game. |
-| Shift + K works, but there are no flames | Use a sports car and rev it high. Calm driving gives no fire. |
+| Shift + L and Shift + K show nothing | Check that both BetterExhaustFlames files are in the `plugins` folder right next to `vise_core.dll`. Then restart the game. |
+| The menu opens, but there are no flames | Your car needs a flame kit from the mod shop, or set **Cars** in the menu to **Sporty cars** or **Every car**. Then rev it high: calm driving gives no fire. |
 | `vise.log` says "NOT RUNNING" | The same line says why: wrong game version, or VISE is too old. |
 | Still stuck | Open `vise.log` in Notepad and search for "Better Exhaust Flames". Then open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) and say what you found. |
 
@@ -91,22 +98,52 @@ Close the game and delete `BetterExhaustFlames.asi` and `BetterExhaustFlames.ini
 
 ## Settings
 
-Open `plugins\BetterExhaustFlames.ini` in Notepad, then restart the game.
+Press **Shift + L** in the game. Changes work right away and are saved when you close the menu.
 
-| Setting | What it does |
+| Key | What it does |
 |---|---|
-| `pop_volume` | How loud the pops are (1.0 = full, 0.3 = quiet) |
-| `pop_rate` | How often it pops (0.5 = about half, up to 2.0) |
-| `pop_length` | How long the flames burn |
-| `night_size`, `night_glow` | Flame size and glow at night |
-| `every_car` | 1 = flames on ordinary cars too |
-| `toggle_key` | 0 = turns the Shift + K key off |
+| Arrow keys | Move and change |
+| Tab | Next page |
+| Enter | Try a flame |
+| Backspace | Close |
+
+On an Xbox controller: hold both shoulder buttons and press down on the d-pad to open it. A tries a flame, B closes.
+
+| Page | What you can change |
+|---|---|
+| **Main** | On/off, which cars, preset (Classic, Realistic, My own), style (Subtle, Normal, Wild), pop amount and volume, reset |
+| **Flames** | Look (Classic, Realistic or Afterburner), quality (Low to Ultra), colour (shop colour, 12 fixed colours, rainbow or your own), size, length, burn time, wind |
+| **Lighting** | Light type (Performance or Volumetric), air glow, brightness, reach, glow and flame size at night, fire light, smoke |
+| **Details** | Angle, spread, and the size of each part of the flame |
+
+Everything is also in `plugins\BetterExhaustFlames.ini`, including `menu_key` if you want another letter than L, and `toggle_key=0` to turn off Shift + K.
+
+### Light type
+
+On the **Lighting** page, for every look:
+
+- **Performance** (the default): the same light as in 1.0 and 1.1, one for the whole car.
+- **Volumetric**: the fire lights up the air and thin smoke around it, the car gets about a third more light, and each side gets lights that move and flicker with its flame. **Air glow** sets how strong the air lights up. The glowing air shows when the car is parked or rolling; the smoke and the moving lights stay while you drive.
+
+### The looks
+
+**Wind** (Off, Light or Strong) makes the flame sway and ripple on some revs, as if a gust catches it. The faster you drive, the straighter it stays. It is off by default.
+
+**Fire light** (Lighting page) sets how much of the game's own fire burns inside the realistic flame. That gives the bloom, the lit smoke and the light on the bumper.
+
+**Afterburner** is made inside the game: layered fire, a hot jet with shimmering air, and smoke. It hangs on the car, so it stays on the pipes at any speed. **Smoke** and **Heat core** set how much of each. The **Realistic** look is painted on the screen, so it shows when the car is parked or rolling, and the afterburner takes over while you drive or spin the car.
+
+**Quality** goes from Low to Ultra. Ultra is the default and draws the flame at full screen resolution. Lower it if your game stutters when a flame is burning.
+
+It is drawn on top of the game picture, so it does not show in mirrors or puddles; the glow on the road does.
 
 ## Good to know
 
 You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
-The mod was tested in game on VODKA (with VISE 0.7.1) and on Larp More Better. Newer versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+**Known issue:** with the Realistic look, the flame can show a split second before its light hits the car. The Classic look doesn't have the painted flame, so use that if it bothers you.
+
+Version 1.8 was tested in game on VODKA with VISE 0.7.1. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 
