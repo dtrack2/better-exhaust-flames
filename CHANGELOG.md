@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.1 (26 December 2026)
+
+- **Fixed:** the Realistic flame now stays on while you drive. Before, it switched to another flame above about 20 km/h. In a fast spin the afterburner still takes over.
+- **Flame and light timing:** the Realistic flame should now show together with its light. If it's early or late on your PC, change **Picture delay** on the **Details** page of the menu.
+- Volumetric air glow now works while driving too.
+
 ## 1.8 (26 December 2026)
 
 - **New flame look: Realistic.** Hot core, blue root, torn edges and a few embers, different every pop. Turn it on in the menu: **Flames**, **Look**.

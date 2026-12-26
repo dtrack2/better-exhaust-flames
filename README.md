@@ -93,7 +93,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.1.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -158,7 +158,7 @@ On the **Lighting** page, for every look:
 
 **Fire light** (Lighting page) sets how much of the game's own fire burns inside the realistic flame. That gives the bloom, the lit smoke and the light on the bumper.
 
-**Afterburner** is made inside the game: layered fire, a hot jet with shimmering air, and smoke. It hangs on the car, so it stays on the pipes at any speed. **Smoke** and **Heat core** set how much of each. The **Realistic** look is painted on the screen, so it shows when the car is parked or rolling, and the afterburner takes over while you drive or spin the car.
+**Afterburner** is made inside the game: layered fire, a hot jet with shimmering air, and smoke. It hangs on the car, so it stays on the pipes at any speed. **Smoke** and **Heat core** set how much of each. The **Realistic** look is painted on the screen, and follows the pipes while you drive. In a fast spin the afterburner takes over.
 
 **Quality** goes from Low to Ultra. Ultra is the default and draws the flame at full screen resolution. Lower it if your game stutters when a flame is burning.
 
@@ -168,7 +168,7 @@ It is drawn on top of the game picture, so it does not show in mirrors or puddle
 
 You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
-**Known issue:** with the Realistic look, the flame can show a split second before its light hits the car. The Classic look doesn't have the painted flame, so use that if it bothers you.
+**Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
 Version 1.8 was tested in game on VODKA with VISE 0.7.1. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
