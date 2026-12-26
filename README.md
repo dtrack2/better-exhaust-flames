@@ -23,7 +23,7 @@
 
 ## See it in action
 
-All filmed in game. The full video with sound is on the [release page](https://github.com/dtrack2/better-exhaust-flames/releases/latest).
+All filmed in game. The full video with sound is on the [1.8 release page](https://github.com/dtrack2/better-exhaust-flames/releases/tag/v1.8).
 
 **Any colour, changed while you play**
 
@@ -93,7 +93,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.1.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.2.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -140,17 +140,32 @@ On an Xbox controller: hold both shoulder buttons and press down on the d-pad to
 |---|---|
 | **Main** | On/off, which cars, preset (Classic, Realistic, My own), style (Subtle, Normal, Wild), pop amount and volume, reset |
 | **Flames** | Look (Classic, Realistic or Afterburner), quality (Low to Ultra), colour (shop colour, 12 fixed colours, rainbow or your own), size, length, burn time, wind |
-| **Lighting** | Light type (Performance or Volumetric), air glow, brightness, reach, glow and flame size at night, fire light, smoke |
+| **Lighting** | Light type (Performance or Volumetric), air glow, brightness, reach, glow and flame size at night, fire light, smoke, daytime strength |
 | **Details** | Angle, spread, and the size of each part of the flame |
 
 Everything is also in `plugins\BetterExhaustFlames.ini`, including `menu_key` if you want another letter than L, and `toggle_key=0` to turn off Shift + K.
+
+### Recommended settings
+
+| Page | Setting | Value |
+|---|---|---|
+| **Main** | Preset | Realistic |
+| **Flames** | Quality | Ultra |
+| | Size | 85% |
+| | Length | 60% |
+| | Wind | Strong |
+| **Lighting** | Air glow | 90% |
+| | Reach | 4 m |
+| | Daytime strength | 60% |
+
+Choose the preset first, then change the rest. Low frame rate? Set **Quality** to **Medium** and **Light type** to **Performance**.
 
 ### Light type
 
 On the **Lighting** page, for every look:
 
 - **Performance** (the default): the same light as in 1.0 and 1.1, one for the whole car.
-- **Volumetric**: the fire lights up the air and thin smoke around it, the car gets about a third more light, and each side gets lights that move and flicker with its flame. **Air glow** sets how strong the air lights up. The glowing air shows when the car is parked or rolling; the smoke and the moving lights stay while you drive.
+- **Volumetric**: the fire lights up the air and thin smoke around it, the car gets about a third more light, and each side gets lights that move and flicker with its flame. **Air glow** sets how strong the air lights up. It follows the light around the car: weak in open sun, stronger in shade, clouds and rain, strongest in tunnels and at night.
 
 ### The looks
 
@@ -159,6 +174,8 @@ On the **Lighting** page, for every look:
 **Fire light** (Lighting page) sets how much of the game's own fire burns inside the realistic flame. That gives the bloom, the lit smoke and the light on the bumper.
 
 **Afterburner** is made inside the game: layered fire, a hot jet with shimmering air, and smoke. It hangs on the car, so it stays on the pipes at any speed. **Smoke** and **Heat core** set how much of each. The **Realistic** look is painted on the screen, and follows the pipes while you drive. In a fast spin the afterburner takes over.
+
+**Daytime strength** (Lighting page) sets how solid the realistic flame is in bright sun. 60% is the default and looks best: more can look fake in daylight, less is hard to see. In darker places it goes to full strength by itself.
 
 **Quality** goes from Low to Ultra. Ultra is the default and draws the flame at full screen resolution. Lower it if your game stutters when a flame is burning.
 
@@ -170,7 +187,7 @@ You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
 **Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
-Version 1.8 was tested in game on VODKA with VISE 0.7.1. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+Version 1.8.2 was tested in game on VODKA with VISE 0.7.1. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 

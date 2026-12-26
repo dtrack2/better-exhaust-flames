@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.2 (27 December 2026)
+
+- **Better flames in daylight:** in bright sun the Realistic flame is now a bit see-through, like real fire, instead of looking painted on. All colours stay the same.
+- **Light that fits where you are:** the flame and the volumetric glow now follow the light around your car. The glow is weak in open sun, stronger in shade, clouds and rain, and strongest in tunnels and at night.
+- **New setting: Daytime strength** on the **Lighting** page. 60% is the default and looks best. The menu warns you if you pick something else.
+- **Flame and light timing** adjusted again. **Picture delay** on the **Details** page now starts at 3.
+
 ## 1.8.1 (26 December 2026)
 
 - **Fixed:** the Realistic flame now stays on while you drive. Before, it switched to another flame above about 20 km/h. In a fast spin the afterburner still takes over.
