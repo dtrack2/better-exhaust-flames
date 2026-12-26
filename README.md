@@ -2,13 +2,11 @@
 
 **Real exhaust flames for GTA VI, timed to every pop.** Replaces the weak vanilla backfire puffs. No game files changed.
 
-![Before and after](media/before-after.gif)
+![Before and after, version 1.8](media/before-after-1.8.gif)
+
+*Left: the game's own flames at their best. Right: version 1.8 with the Realistic look and volumetric light.*
 
 ### [⬇ Download the latest version](https://github.com/dtrack2/better-exhaust-flames/releases/latest) · [Installation guide](#installation-guide) · [What's new](CHANGELOG.md)
-
-![The Realistic look in six colours](media/colours.jpg)
-
-*The Realistic look with volumetric light, filmed in game. Watch the showcase video on the [release page](https://github.com/dtrack2/better-exhaust-flames/releases/latest).*
 
 ## What it does
 
@@ -22,6 +20,35 @@
 - **Three looks:** Classic, **Realistic** (hot core, blue root, torn edges) or **Afterburner** (hot jet with shimmering air). Pick one in the menu.
 - **Two light types:** **Performance** for the best frame rate, or **Volumetric**, where the fire lights up the air and smoke around it.
 - **Shift + K:** turn the whole mod on or off any time while playing.
+
+## See it in action
+
+All filmed in game. The full video with sound is on the [release page](https://github.com/dtrack2/better-exhaust-flames/releases/latest).
+
+**Any colour, changed while you play**
+
+![Changing the flame colour in the menu](media/colours-1.8.gif)
+
+**Performance and Volumetric light**
+
+![Performance light, then volumetric light](media/light-1.8.gif)
+
+**Wind: Off, Light and Strong**
+
+![Wind off, light and strong side by side](media/wind-1.8.gif)
+
+**Quality: Low to Ultra**
+
+![Low, Medium, High and Ultra quality side by side](media/quality-1.8.gif)
+
+<details>
+<summary><b>Older version: before and after 1.0</b></summary>
+
+![Before and after, version 1.0](media/before-after-1.0.gif)
+
+This look is still in the mod. Set **Preset** to **Classic** in the menu.
+
+</details>
 
 ## Installation guide
 
