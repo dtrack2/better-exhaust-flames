@@ -2,7 +2,7 @@
 
 **Real exhaust flames for GTA VI, timed to every pop.** Replaces the weak vanilla backfire puffs. No game files changed.
 
-![Before and after, version 1.8](media/before-after-1.8.gif)
+![Before and after, version 1.8](media/before-after-1.8.webp)
 
 *Left: the game's own flames at their best. Right: version 1.8 with the Realistic look and volumetric light.*
 
@@ -27,19 +27,19 @@ All filmed in game. The full video with sound is on the [release page](https://g
 
 **Any colour, changed while you play**
 
-![Changing the flame colour in the menu](media/colours-1.8.gif)
+![Changing the flame colour in the menu](media/colours-1.8.webp)
 
 **Performance and Volumetric light**
 
-![Performance light, then volumetric light](media/light-1.8.gif)
+![Performance light, then volumetric light](media/light-1.8.webp)
 
 **Wind: Off, Light and Strong**
 
-![Wind off, light and strong side by side](media/wind-1.8.gif)
+![Wind off, light and strong side by side](media/wind-1.8.webp)
 
 **Quality: Low to Ultra**
 
-![Low, Medium, High and Ultra quality side by side](media/quality-1.8.gif)
+![Low, Medium, High and Ultra quality side by side](media/quality-1.8.webp)
 
 <details>
 <summary><b>Older version: before and after 1.0</b></summary>
