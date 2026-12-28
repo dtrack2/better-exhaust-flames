@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.3 (28 December 2026)
+
+- **Fixed: crash at start on many CPUs** (`EXCEPTION_ILLEGAL_INSTRUCTION` in `vise.log`, no menu, no flames). Every version before this one needed AVX-512 by mistake, which many Intel and AMD CPUs don't have. The mod now runs on every 64-bit CPU.
+- **Tequila support:** the installer finds Tequila by itself, and the exhaust sound works with its native version too. Not tried in game on Tequila yet.
+- **New: `Get-Log.cmd`.** Something not working? Double-click it. It puts one report on your desktop that says what's wrong and is easy to send. Nothing is sent by itself.
+
+The look and the settings are the same as in 1.8.2.
+
 ## 1.8.2 (27 December 2026)
 
 - **Better flames in daylight:** in bright sun the Realistic flame is now a bit see-through, like real fire, instead of looking painted on. All colours stay the same.

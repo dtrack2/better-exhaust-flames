@@ -54,12 +54,13 @@ This look is still in the mod. Set **Preset** to **Classic** in the menu.
 
 Never installed a mod before? Follow these steps in order.
 
-You need **game version 1.0.2.1** in **story mode**, on Windows, running through one of these PC builds:
+You need **game version 1.0.2.1** in **story mode**, on Windows, with any 64-bit Intel or AMD CPU, running through one of these PC builds:
 
 | PC build | Status | Where VISE and `plugins` go |
 |---|---|---|
 | **VODKA** | Tested in game | next to `vodka.exe` |
 | **Larp More Better** | Tested in game with 1.1 | `bin` |
+| **Tequila** | Should work (VISE 1.1.0 or newer) | next to `tequila.exe` |
 | **LarpCity** | Should work | `Larp\bin` |
 | **CNF-Larp** | Should work | `bin` |
 | **Clancy** | Should work | `mods\vise` |
@@ -75,7 +76,7 @@ Start the game once without any mods, then **close it**.
 
 ### Step 2: Install VISE
 
-VISE is the mod loader. This mod can't run without it. **Already have VISE 0.7.1 or newer? Skip to step 3.**
+VISE is the mod loader. This mod can't run without it. **Already have VISE 0.7.1 or newer? Skip to step 3.** Tequila needs VISE 1.1.0 or newer.
 
 **Larp More Better:** open `larp-launcher.exe`, go to the **Mods** tab and click **Install VISE**.
 
@@ -93,9 +94,11 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.2.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.3.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
+
+**Tequila:** use `Install.cmd`, not the **Mods** page of the Tequila launcher. That page puts mods in the `mods` folder, where VISE doesn't look.
 
 Updating? Do the same. Your settings are kept.
 
@@ -116,12 +119,13 @@ Updating? Do the same. Your settings are kept.
 | The installer says VISE was not found | Choose your build's main folder, not the game's folder. If that doesn't help, do step 2 again. |
 | Shift + L and Shift + K show nothing | Check that both BetterExhaustFlames files are in the `plugins` folder right next to `vise_core.dll`. Then restart the game. |
 | The menu opens, but there are no flames | Your car needs a flame kit from the mod shop, or set **Cars** in the menu to **Sporty cars** or **Every car**. Then rev it high: calm driving gives no fire. |
+| `vise.log` says `EXCEPTION_ILLEGAL_INSTRUCTION` | You have a version older than 1.8.3. Those crash on many CPUs. Update to the latest one. |
 | `vise.log` says "NOT RUNNING" | The same line says why: wrong game version, or VISE is too old. |
-| Still stuck | Open `vise.log` in Notepad and search for "Better Exhaust Flames". Then open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) and say what you found. |
+| Still stuck | Double-click `Get-Log.cmd` from the zip. It puts `BetterExhaustFlames-report.txt` on your desktop, and the top of it says what's wrong. If that doesn't help, open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) and drag the file in. |
 
 ## Remove
 
-Close the game and delete `BetterExhaustFlames.asi` and `BetterExhaustFlames.ini` from `plugins`.
+Close the game and delete the `BetterExhaustFlames` files (`.asi`, `.ini` and `.log`) from `plugins`.
 
 ## Settings
 
@@ -187,11 +191,11 @@ You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
 **Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
-Version 1.8.2 was tested in game on VODKA with VISE 0.7.1. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+Version 1.8.2 was tested in game on VODKA with VISE 0.7.1, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 
-Open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) with your PC build, a short clip with sound, the car, and the flame colour. If you add `vise.log`, look through it first: it can show folder names from your PC.
+Open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) with your PC build, a short clip with sound, the car, and the flame colour. Please add the report from `Get-Log.cmd`. Folder names and your user name are hidden in it, but have a look before you post it.
 
 ## Credits
 
