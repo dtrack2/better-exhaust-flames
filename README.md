@@ -54,7 +54,7 @@ This look is still in the mod. Set **Preset** to **Classic** in the menu.
 
 Never installed a mod before? Follow these steps in order.
 
-You need **game version 1.0.2.1** in **story mode**, on Windows, with any 64-bit Intel or AMD CPU, running through one of these PC builds:
+You need **game version 1.0.2.1** in **story mode**, on Windows, with any 64-bit Intel or AMD CPU, running through one of these PC builds. On Linux? See [Linux](#linux).
 
 | PC build | Status | Where VISE and `plugins` go |
 |---|---|---|
@@ -68,7 +68,7 @@ You need **game version 1.0.2.1** in **story mode**, on Windows, with any 64-bit
 | **Vesper** | Should work | next to `vesper.exe` |
 | **LARPSLOP** | Should work | next to `larp.exe` |
 
-"Should work" means it runs the same game version and supports VISE, but nobody has tried this mod on it in game yet. If you do, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues). Other builds with VISE may work too. Native Linux builds don't.
+"Should work" means it runs the same game version and supports VISE, but nobody has tried this mod on it in game yet. If you do, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues). Other builds with VISE may work too. On Linux only PengVIn is supported, see [Linux](#linux).
 
 ### Step 1: Make sure the game runs
 
@@ -94,7 +94,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.3.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.9.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -110,6 +110,16 @@ Updating? Do the same. Your settings are kept.
 2. Get in a car and press **Shift + L**. The menu should open. Press **Enter** to try a flame.
 3. By default only cars with a **flame kit from the mod shop** shoot flames. To change that, set **Cars** in the menu.
 4. Rev the engine high and let off the gas, or drive hard and shift at high revs.
+
+## Linux
+
+The same zip has a version for **PengVIn**. It doesn't need VISE. You need game version 1.0.2.1 and a PengVIn with mod interface 1.6 or newer.
+
+1. Close the game and extract the zip.
+2. Open its `Linux` folder and copy the folder `better-exhaust-flames` into the mods folder you picked in **PengVIn Launcher**, **Mods**.
+3. Switch the mod on in that list and start the game. The keys are the same.
+
+This version is new and **not tried in game yet**. If you try it, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues). The log and your settings are in `.pengvin/data/better-exhaust-flames/` inside your mods folder.
 
 ## It's not working
 
@@ -191,7 +201,7 @@ You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
 **Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
-Version 1.8.2 was tested in game on VODKA with VISE 0.7.1, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+Version 1.8.9 was tested in game on VODKA, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 
@@ -199,4 +209,4 @@ Open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) with yo
 
 ## Credits
 
-Built on [VISE](https://github.com/letilav0/VISE) by letilav0 (MIT, see [THIRD-PARTY.txt](THIRD-PARTY.txt)). Fan-made, not affiliated with Rockstar Games or Take-Two.
+Built on [VISE](https://github.com/letilav0/VISE) by letilav0 (MIT, see [THIRD-PARTY.txt](THIRD-PARTY.txt)). The Linux version uses the mod interface of PengVIn (MIT). Fan-made, not affiliated with Rockstar Games or Take-Two.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.8.9 (30 December 2026)
+
+- **Fixed: side exhausts.** Fire now comes out of the side pipes, pointing outwards, and no longer out of the back as well. Works for single, double and triple side exhausts from the mod shop, with or without a flame kit.
+- **Fixed: flames where there's no pipe.** Only the exhausts that are really on your car shoot fire. A single exhaust gives a single flame, and no exhaust gives no fire.
+- **Fixed: side flames showing through the car.** The Realistic flame and its glow now stop at the edge of the body.
+- **New: Linux version for PengVIn**, in the same zip. It doesn't need VISE. It passes the mod's own tests, but nobody has tried it in game yet.
+
+The settings are the same as in 1.8.3. Versions 1.8.4 to 1.8.8 were never released.
+
 ## 1.8.3 (28 December 2026)
 
 - **Fixed: crash at start on many CPUs** (`EXCEPTION_ILLEGAL_INSTRUCTION` in `vise.log`, no menu, no flames). Every version before this one needed AVX-512 by mistake, which many Intel and AMD CPUs don't have. The mod now runs on every 64-bit CPU.
