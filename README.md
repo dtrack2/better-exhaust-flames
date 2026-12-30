@@ -94,7 +94,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.9.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.10.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -119,7 +119,7 @@ The same zip has a version for **PengVIn**. It doesn't need VISE. You need game 
 2. Open its `Linux` folder and copy the folder `better-exhaust-flames` into the mods folder you picked in **PengVIn Launcher**, **Mods**.
 3. Switch the mod on in that list and start the game. The keys are the same.
 
-This version is new and **not tried in game yet**. If you try it, please [say how it went](https://github.com/dtrack2/better-exhaust-flames/issues). The log and your settings are in `.pengvin/data/better-exhaust-flames/` inside your mods folder.
+Use 1.8.10 or newer: 1.8.9 gave no flames on Linux. This version was tested in game by a Linux player. Something wrong? Please open an [issue](https://github.com/dtrack2/better-exhaust-flames/issues) and add `BetterExhaustFlames.log`. The log and your settings are in `.pengvin/data/better-exhaust-flames/` inside your mods folder.
 
 ## It's not working
 
@@ -201,7 +201,7 @@ You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
 **Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
-Version 1.8.9 was tested in game on VODKA, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+Version 1.8.9 was tested in game on VODKA (1.8.10 changes nothing on Windows), 1.8.10 on Linux with PengVIn, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 

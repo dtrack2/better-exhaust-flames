@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.10 (30 December 2026)
+
+- **Fixed: no flames at all on Linux.** The mod couldn't connect to the game's backfire sound in PengVIn, so it never heard a pop. That was a mistake in the mod.
+- **Fixed: shop exhausts not found on Linux.** Flames now come out of the exhaust you fitted in the mod shop there too, side exhausts included.
+
+Nothing changed on Windows. The settings are the same.
+
 ## 1.8.9 (30 December 2026)
 
 - **Fixed: side exhausts.** Fire now comes out of the side pipes, pointing outwards, and no longer out of the back as well. Works for single, double and triple side exhausts from the mod shop, with or without a flame kit.
