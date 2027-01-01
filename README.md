@@ -62,7 +62,7 @@ You need **game version 1.0.2.1** in **story mode**, on Windows, with any 64-bit
 | **Larp More Better** | Tested in game with 1.1 | `bin` |
 | **Tequila** | Should work (VISE 1.1.0 or newer) | next to `tequila.exe` |
 | **LarpCity** | Should work | `Larp\bin` |
-| **CNF-Larp** | Should work | `bin` |
+| **CNF** | Tested in game with 1.8.11 | `bin` |
 | **Clancy** | Should work | `mods\vise` |
 | **VIctory**, **ReVIctory** | Should work | next to `victory.exe` or `revictory.exe` |
 | **Vesper** | Should work | next to `vesper.exe` |
@@ -94,7 +94,7 @@ Start the game once, wait until you're in story mode, then close it. There shoul
 
 ### Step 3: Install Better Exhaust Flames
 
-1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.10.zip`. Don't pick "Source code".
+1. Open the [download page](https://github.com/dtrack2/better-exhaust-flames/releases/latest) and get `BetterExhaustFlames-1.8.11.zip`. Don't pick "Source code".
 2. Right-click the zip and choose **Extract All**.
 3. Double-click `Install.cmd`. Pick your build from the list, or choose its folder. You can also drop your build's folder onto `Install.cmd`.
 
@@ -201,7 +201,7 @@ You may notice a tiny hitch (about 0.1 s) the first time you get into a car.
 
 **Realistic flame shows before or after its light?** Change **Picture delay** on the **Details** page: higher if the flame is early, lower if it's late.
 
-Version 1.8.9 was tested in game on VODKA (1.8.10 changes nothing on Windows), 1.8.10 on Linux with PengVIn, and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
+Version 1.8.11 was tested in game on the new CNF build (1 January 2027), 1.8.9 on VODKA, 1.8.10 on Linux with PengVIn (1.8.11 changes nothing for those two), and the CPU fix of 1.8.3 on VODKA with an Intel i5-10400F and VISE 1.1.0. Larp More Better was tested with 1.1. Newer VISE versions support the same plugins, but if something breaks after a VISE update, please open an issue.
 
 ## Found a bug?
 

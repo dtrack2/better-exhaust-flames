@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.11 (1 January 2027)
+
+- **CNF: flames stay on the exhaust.** On CNF's new build the Realistic flame could trail behind the car while the camera moved, like when braking or turning. CNF shows its picture sooner than other builds, and the flame now keeps up with it.
+- **CNF is now tested in game.**
+
+Nothing changed on other builds or on Linux. The settings are the same.
+
 ## 1.8.10 (30 December 2026)
 
 - **Fixed: no flames at all on Linux.** The mod couldn't connect to the game's backfire sound in PengVIn, so it never heard a pop. That was a mistake in the mod.
