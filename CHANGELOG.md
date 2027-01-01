@@ -2,8 +2,8 @@
 
 ## 1.8.11 (1 January 2027)
 
-- **CNF: flames stay on the exhaust.** On CNF's new build the Realistic flame could trail behind the car while the camera moved, like when braking or turning. CNF shows its picture sooner than other builds, and the flame now keeps up with it.
-- **CNF is now tested in game.**
+- **Fixed: flames trailing behind the car.** On CNF ee424ca0e9 the Realistic flame could trail behind the car while the camera moved, like when braking or turning. CNF shows its picture sooner than other builds, and the flame now keeps up with it.
+- **CNF ee424ca0e9 is now tested in game.**
 
 Nothing changed on other builds or on Linux. The settings are the same.
 
